@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#080A09" stroke="#2AA892" stroke-opacity="0.38" stroke-width="2" />
+  <circle cx="49" cy="15" r="4" fill="#2AA892" />
+  <!-- Minimalist geometric-editorial AB monogram -->
+  <path
+    d="M15 45L22.5 21H26L33.5 45M17.4 37.5H31.1"
+    stroke="#FAF9F6"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M37 21H44.5C48.1 21 50.5 23.1 50.5 26.4C50.5 29.1 48.8 31 46 31.8C49.3 32.5 51.3 34.8 51.3 38.1C51.3 42.1 48.4 45 44.2 45H37V21ZM39.8 30.8H44C46.3 30.8 47.6 29.4 47.6 27.1C47.6 24.8 46.3 23.6 44 23.6H39.8V30.8ZM39.8 42.4H44.1C46.7 42.4 48.3 40.9 48.3 38.1C48.3 35.4 46.7 33.4 43.9 33.4H39.8V42.4Z"
+    fill="#FAF9F6"
+  />
+</svg>
